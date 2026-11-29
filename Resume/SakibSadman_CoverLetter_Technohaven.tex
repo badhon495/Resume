@@ -1,0 +1,77 @@
+%-------------------------
+% Cover Letter in Latex
+% For: Software Quality Assurance Engineer, Technohaven Company Ltd.
+%------------------------
+
+\documentclass[a4paper]{article}
+\usepackage{fontsize}
+\changefontsize{11pt}
+
+\usepackage{latexsym}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[colorlinks=true, urlcolor=blue, linkcolor=blue, citecolor=blue]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{parskip}
+\input{glyphtounicode}
+
+\usepackage{iftex}
+\ifPDFTeX
+\usepackage[T1]{fontenc}
+\usepackage[sfdefault]{arimo}
+\else
+\usepackage{fontspec}
+\usepackage[sfdefault]{arimo}
+\fi
+\usepackage{fontawesome5}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\usepackage[a4paper, margin=1in]{geometry}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\setlength{\parskip}{10pt}
+
+\pdfgentounicode=1
+
+%-------------------------------------------
+\begin{document}
+
+\noindent November 29, 2026
+
+\noindent Hiring Team \\
+Technohaven Company Ltd. \\
+Mohakhali DOHS, Dhaka
+
+\noindent \textbf{Subject: Application for the position of Software Quality Assurance Engineer}
+
+\noindent Dear Hiring Manager,
+
+\noindent I am writing to apply for the Software Quality Assurance Engineer position at Technohaven Company Ltd. I graduated in Computer Science from BRAC University with a CGPA of 3.74/4.00 and most recently worked as a Trainee Software Engineer at National Polymer Group, where testing was a large part of my day-to-day work. Technohaven's CMMI Level 3 focus on defined, documented processes is the kind of environment I want to grow in as a QA engineer.
+
+\noindent At National Polymer Group, I tested the company's website and backend systems and found more than 10 defects, including a critical authentication vulnerability. While connecting backend services to the frontend, I tested the API endpoints with Postman and Swagger, checking request and response payloads, status codes, and error handling. After each new feature, I ran load tests with k6 on the demo server to catch performance bottlenecks before deployment. I also ran integration, regression, and exploratory testing across the sales, office, and ERP applications, and wrote clear, reproducible defect reports for the development team.
+
+\noindent Outside work, I wrote more than 40 automated unit and UI tests (JUnit, Espresso) as a regression suite for an Android app I built and shipped, and did cross-browser and cross-device testing for a CGPA planner that now serves over 10,000 users a month. My Google Cybersecurity Professional Certificate and Postman API Fundamentals Student Expert badge back up my interest in security and API testing. I am comfortable writing test scripts in Python and Java, and I am keen to deepen my skills with tools such as JMeter, OWASP ZAP, and Playwright.
+
+\noindent I would be glad to talk more about how I could contribute to your QA team. Thank you for considering my application.
+
+\vspace{6pt}
+\noindent Sincerely, \\
+\noindent Md Sakib Sadman Badhon \\
++8801838214970 \\
+\href{mailto:badhon495@gmail.com}{badhon495@gmail.com} \\
+\href{https://linkedin.com/in/badhon495/}{linkedin.com/in/badhon495}
+
+\end{document}
