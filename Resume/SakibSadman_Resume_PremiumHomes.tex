@@ -1,0 +1,258 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[a4paper]{article}
+\usepackage{fontsize}
+\changefontsize{11pt}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[colorlinks=true, urlcolor=blue, linkcolor=blue, citecolor=blue]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\usepackage{iftex}
+\ifPDFTeX
+\usepackage[T1]{fontenc}
+\usepackage[sfdefault]{biolinum}
+\else
+\usepackage{fontspec}
+\usepackage[sfdefault]{biolinum}
+\fi
+\usepackage{fontawesome5}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\setlength{\footskip}{3.60004pt}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.7in}
+\addtolength{\evensidemargin}{-0.7in}
+\addtolength{\textwidth}{1.4in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\titlespacing*{\section}{0pt}{11pt}{8pt}
+
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% Define a custom command for sub-headers
+\newcommand{\subheading}[1]{\noindent \textbf{#1} \\}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Md Sakib Sadman Badhon} \\ \vspace{4pt}
+    \faMapMarker*~Mohammadpur, Dhaka \enspace
+    \faIcon{mobile-alt}~+8801838214970 \enspace
+    \faEnvelope~\href{mailto:badhon495@gmail.com}{badhon495@gmail.com} \enspace
+    \faLinkedin~\href{https://linkedin.com/in/badhon495/}{linkedin.com/in/badhon495} \\ \vspace{4pt}
+    \faGlobe~\href{https://badhon495.github.io/}{badhon495.github.io} \enspace
+    \faGithub~\href{https://github.com/badhon495}{github.com/badhon495} \enspace
+\end{center}
+
+
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Trainee Software Engineer}{Apr. 2026 -- Nov. 2026}
+      {\href{https://www.nationalpolymer.net/}{\textcolor{black}{National Polymer Group}}}{Dhaka, Bangladesh}
+      \resumeItemListStart
+        \resumeItem{Maintained the company's official website (\textbf{Laravel/PHP}, \textbf{MySQL}); upgraded PHP and Laravel versions to patch the \textbf{PHP2Shell} vulnerability and fixed \textbf{authentication vulnerabilities} found among \textbf{10+ defects} in security testing.}
+        \resumeItem{Delivered \textbf{8+ features} on the mobile Sales app (\textbf{React}, \textbf{Node.js}), the company's frontline data-collection tool used by \textbf{1,200+ users}, including conveyance bill submission, an analytics dashboard, pause-order delivery, and attendance history, integrating \textbf{RESTful APIs}.}
+        \resumeItem{Debugged frontend, backend, and database issues reported by users; verified API payloads and error handling with \textbf{Postman} and \textbf{Swagger}, and ran \textbf{k6} load tests to catch performance bottlenecks before deployment.}
+        \resumeItem{Cut Sales app size from \textbf{35 MB to 16 MB} by replacing outdated packages and removing dead code; migrated the Office app from React Native to Kotlin (\textbf{19 MB to 5 MB}).}
+        \resumeItem{Ran exploratory testing on the in-house \textbf{ERP} (Oracle EBS) before release, writing reproducible reports for \textbf{5+ defects}.}
+        \resumeItem{Supported the production \textbf{Linux} server (\textbf{cPanel/Plesk}): domains, DNS, SSL, a \textbf{staging clone} for pre-release testing, and \textbf{Bash} scripts for backups and routine maintenance.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+
+
+%-----------EDUCATION-----------
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {\textbf{Bachelor of Science in Computer Science}}{Jan. 2022 -- Jan. 2026}
+{\href{https://www.bracu.ac.bd/}{\textcolor{black}{BRAC University}}}{Dhaka, Bangladesh}
+      \resumeItemListStart
+        \resumeItem{CGPA: \textbf{3.74}/4.00 (High Distinction); \href{https://www.bracu.ac.bd/academics/policies-and-procedures/academic-standings-and-honors}{\textcolor{black}{Vice Chancellor's List, Dean's List}}, and \href{https://www.bracu.ac.bd/admissions/international-applicants/scholarship-financial-aid}{\textcolor{black}{Merit Scholarship}} across \textbf{6 of 12 semesters}.}
+        \resumeItem{Relevant Coursework: DBMS, System Analysis \& Design, Programming for the Internet, Cloud Computing, Networking}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+  \begin{itemize}[leftmargin=0.15in, label={}, itemsep=3pt]
+
+    \item
+    \textbf{ShikkhaDwar (Learning Management System)} \textit{\small (Team of 3)} \hfill 2025\\
+    \small\textit{Flask, SQLAlchemy, PostgreSQL, Gunicorn, Render} \hfill
+    \href{https://shikkhadwar-81r2.onrender.com/}{Live} $|$
+    \href{https://github.com/nihal-kabir/ShikkhaDwar}{Code}
+    \vspace{-5pt}
+    \resumeItemListStart
+      \resumeItem{Architected a \textbf{role-based} LMS (student, instructor, admin) with \textbf{11 relational models} and \textbf{40+ REST endpoints}, using hashed credentials, input validation, and ownership checks for authorization.}
+      \resumeItem{Built an assessment engine with auto-grading and a gradebook; deployed the Gunicorn/PostgreSQL stack, managing environment config, database setup, and releases.}
+    \resumeItemListEnd
+
+    \item
+    \textbf{Karigor (Workshop Appointment System)} \hfill 2025\\
+    \small\textit{Laravel, PHP, SQLite, Blade} \hfill
+    \href{https://karigor.onrender.com/}{Live} $|$
+    \href{https://github.com/badhon495/Karigor}{Code}
+    \vspace{-5pt}
+    \resumeItemListStart
+      \resumeItem{Built a Laravel booking system with client and admin panels, where admins view, modify, and reassign appointments; enforced a business rule of \textbf{max 4 active cars per mechanic per day}.}
+    \resumeItemListEnd
+
+    \item
+    \textbf{ParkIt (Parking Slot Booking Platform)} \hfill 2025\\
+    \small\textit{Laravel, PHP} \hfill
+    \href{https://parkit-2arc.onrender.com/}{Live} $|$
+    \href{https://github.com/badhon495/ParkIt}{Code}
+    \vspace{-5pt}
+    \resumeItemListStart
+      \resumeItem{Built a two-sided marketplace where owners list garages and drivers search and book slots, with Laravel authentication, profile management, and email-based password reset.}
+    \resumeItemListEnd
+
+    \item
+    \textbf{Should I Retake (Academic Analytics Platform)} \hfill 2025\\
+    \small\textit{JavaScript, PDF.js, SheetJS} \hfill
+    \href{https://badhon495.github.io/should-i-retake/}{Live} $|$
+    \href{https://github.com/badhon495/should-i-retake}{Code}
+    \vspace{-5pt}
+    \resumeItemListStart
+      \resumeItem{Built a privacy-first CGPA planner that parses grade sheets in-browser, serving \textbf{10,000+ monthly users} at zero infrastructure cost; tuned with debounced updates and DOM caching for low-end devices.}
+    \resumeItemListEnd
+
+    \item
+    \textbf{Dhikr (Android App)} \hfill 2026\\
+    \small\textit{Kotlin, Jetpack Compose, Room, JUnit} \hfill
+    \href{https://github.com/badhon495/Dhikr/releases}{Download} $|$
+    \href{https://github.com/badhon495/Dhikr}{Code}
+    \vspace{-5pt}
+    \resumeItemListStart
+      \resumeItem{Shipped an offline-first app with backups, analytics, and Google Drive sync using \textbf{AI-assisted development (Claude Code)} while owning architecture and code review; covered it with \textbf{40+ automated tests}.}
+    \resumeItemListEnd
+
+  \end{itemize}
+
+
+
+
+%-----------OPEN SOURCE-----------
+\section{Open Source}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+    \textbf{Maintainer}, \href{https://github.com/tldr-pages/tldr}{tldr-pages} \& \href{https://github.com/open-telemetry}{OpenTelemetry} --- \textbf{50+ merged pull requests} across repositories with \textbf{62,000+ combined GitHub stars}, following Git/GitHub review workflows and GitHub Actions CI.
+    }}
+  \end{itemize}
+
+
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+\textbf{Languages:} PHP, JavaScript, SQL, Python, Java, Kotlin, Bash \;|\;
+\textbf{Frameworks:} Laravel, React, Node.js, Flask\\
+\textbf{Databases:} MySQL, PostgreSQL, Oracle (schema design, query writing \& optimization)\\
+\textbf{Backend:} RESTful API design \& integration, authentication, role-based access control, validation\\
+\textbf{DevOps \& Tools:} Git, GitHub, GitHub Actions, Linux, cPanel/Plesk, Docker, Postman, Swagger, k6, Jira, Claude Code
+}}
+\end{itemize}
+
+
+
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+    \href{https://badges.parchment.com/public/assertions/ZF0yx-i3T1CvXYwDLEUneA?identity__email=sakib.sadman.badhon\%40g.bracu.ac.bd}{\textcolor{black}{\textbf{Postman API Fundamentals Student Expert}}} (2025) --- API requests, response codes, test scripting, and API key authorization. \\
+    \href{https://www.credly.com/badges/d5c30c19-02db-4c5f-9bc9-4bd0f4b6a89e/public_url}{\textcolor{black}{\textbf{GitHub Foundations Certification}}} (2024) --- Git workflows, collaboration, and repository management. \\
+    \href{https://coursera.org/share/44fd8f381cb39ac45892569cdf6f7674}{\textcolor{black}{\textbf{Google Cybersecurity Professional Certificate}}} (2023) --- Linux security, SQL, threats, and incident response.
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}
