@@ -1,0 +1,243 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[a4paper]{article}
+\usepackage{fontsize}
+\changefontsize{11pt}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[colorlinks=true, urlcolor=blue, linkcolor=blue, citecolor=blue]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\usepackage{iftex}
+\ifPDFTeX
+\usepackage[T1]{fontenc}
+\usepackage[sfdefault]{biolinum}
+\else
+\usepackage{fontspec}
+\usepackage[sfdefault]{biolinum}
+\fi
+\usepackage{fontawesome5}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\setlength{\footskip}{3.60004pt}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.7in}
+\addtolength{\evensidemargin}{-0.7in}
+\addtolength{\textwidth}{1.4in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\titlespacing*{\section}{0pt}{11pt}{8pt}
+
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% Define a custom command for sub-headers
+\newcommand{\subheading}[1]{\noindent \textbf{#1} \\}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Md Sakib Sadman Badhon} \\ \vspace{4pt}
+    \faMapMarker*~Mohammadpur, Dhaka \enspace
+    \faIcon{mobile-alt}~+8801838214970 \enspace
+    \faEnvelope~\href{mailto:badhon495@gmail.com}{badhon495@gmail.com} \enspace
+    \faLinkedin~\href{https://linkedin.com/in/badhon495/}{linkedin.com/in/badhon495} \\ \vspace{4pt}
+    \faGlobe~\href{https://badhon495.github.io/}{badhon495.github.io} \enspace
+    \faGithub~\href{https://github.com/badhon495}{github.com/badhon495} \enspace
+\end{center}
+
+
+
+
+%-----------SUMMARY-----------
+\section{Summary}
+\small{Computer Science graduate (CGPA \textbf{3.74}, BRAC University) with hands-on IT support and systems experience for \textbf{1,200+ users}: resolving software, Wi-Fi/LAN, internet, and email issues; setting up accounts and access for new users; and keeping Linux servers secure, backed up, and available. Calm under pressure, clear with non-technical staff, and used to working with other teams and vendors. Seeking to keep Shajgoj's IT infrastructure and business operations running smoothly as \textbf{Sr. Executive -- IT \& Systems Support}.}
+
+
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Trainee Engineer}{Apr. 2026 -- Nov. 2026}
+      {\href{https://www.nationalpolymer.net/}{\textcolor{black}{National Polymer Group}}}{Dhaka, Bangladesh}
+      \resumeItemListStart
+        \resumeItem{Provided day-to-day \textbf{IT support} to staff: fixed \textbf{software, Wi-Fi/LAN, internet, and email} problems; installed and configured software; resolved Windows OS issues.}
+        \resumeItem{Handled \textbf{user onboarding}: set up accounts and application access for new users, and supported \textbf{1,200+ users} of in-house Sales, Dealer, and Office business applications.}
+        \resumeItem{Administered the production \textbf{Linux} server (Oracle Linux, cPanel/Plesk): \textbf{DNS}, \textbf{SSL/TLS} certificates, \textbf{firewall} rules, services, and log monitoring.}
+        \resumeItem{Wrote \textbf{cron}-scheduled \textbf{Bash} scripts for \textbf{data backups} and routine maintenance, and supported database backup and recovery.}
+        \resumeItem{Strengthened \textbf{IT security}: patched the \textbf{PHP2Shell} vulnerability and authentication flaws among \textbf{10+ security defects} found in testing.}
+        \resumeItem{Restored service during outages, logged and prioritized user issues, tested updates on a \textbf{staging clone} before rollout, and wrote \textbf{root-cause notes} and \textbf{documentation}; coordinated with network, database, and business teams.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+\textbf{IT Support:} Windows 10/11, software installation and configuration, email, user onboarding, issue logging and escalation\\
+\textbf{Systems \& Servers:} Linux (Ubuntu, Debian, Oracle Linux), cPanel/Plesk, Nginx, systemd, cron, log monitoring, Bash and Python scripting\\
+\textbf{Networking:} TCP/IP, LAN/Wi-Fi, DNS, HTTP/HTTPS, internet troubleshooting\\
+\textbf{Security \& Backup:} Firewall rules, SSL/TLS, vulnerability patching, access management, data backups and recovery\\
+\textbf{Tools:} Microsoft Office (Excel, Word, PowerPoint), Git, Docker, SQL (MySQL, PostgreSQL, Oracle), technical documentation
+}}
+\end{itemize}
+
+
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {\textbf{Bachelor of Science in Computer Science}}{Jan. 2022 -- Jan. 2026}
+{\href{https://www.bracu.ac.bd/}{\textcolor{black}{BRAC University}}}{Dhaka, Bangladesh}
+      \resumeItemListStart
+        \resumeItem{CGPA: \textbf{3.74}/4.00 (High Distinction); \href{https://www.bracu.ac.bd/academics/policies-and-procedures/academic-standings-and-honors}{\textcolor{black}{Vice Chancellor's List, Dean's List}}, and \href{https://www.bracu.ac.bd/admissions/international-applicants/scholarship-financial-aid}{\textcolor{black}{Merit Scholarship}} across \textbf{6 of 12 semesters}.}
+        \resumeItem{Relevant Coursework: Computer Networks, Data Communication, Operating Systems, Computer Architecture, DBMS, Cloud Computing, Ethical Hacking}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+    \href{https://coursera.org/share/2afadc6ce043cc25337eb8c8fe61c9b6}{\textcolor{black}{\textbf{Google IT Automation with Python}}} (2024) $|$
+    \href{https://coursera.org/share/44fd8f381cb39ac45892569cdf6f7674}{\textcolor{black}{\textbf{Google Cybersecurity Professional Certificate}}} (2023) \\
+    \href{https://badges.parchment.com/public/assertions/ZF0yx-i3T1CvXYwDLEUneA?identity__email=sakib.sadman.badhon\%40g.bracu.ac.bd}{\textcolor{black}{\textbf{Postman API Fundamentals Student Expert}}} (2025) $|$
+    \href{https://www.credly.com/badges/d5c30c19-02db-4c5f-9bc9-4bd0f4b6a89e/public_url}{\textcolor{black}{\textbf{GitHub Foundations Certification}}} (2024)
+    }}
+ \end{itemize}
+
+
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+  \begin{itemize}[leftmargin=0.15in, label={}, itemsep=3pt]
+
+    \item
+    \textbf{Easy Docker Installation (Infrastructure Automation)} \hfill 2024\\
+    \small\textit{Bash, Linux, Docker} \hfill
+    \href{https://github.com/badhon495/Easy_Docker_Installation}{Code}
+    \vspace{-5pt}
+    \resumeItemListStart
+      \resumeItem{One-command script that detects the Linux system and installs Docker on \textbf{8 distributions} (Ubuntu, Debian, CentOS, Fedora, and more), replacing \textbf{20+ manual setup steps} and avoiding errors when preparing many machines.}
+    \resumeItemListEnd
+
+    \item
+    \textbf{Network Intrusion Detection System (Cybersecurity)} \textit{\small (Team of 3)} \hfill 2024\\
+    \small\textit{Python, scikit-learn, Streamlit} \hfill
+    \href{https://github.com/debjotyms/streamlit-ml-intrusion-detection-system}{Code}
+    \vspace{-5pt}
+    \resumeItemListStart
+      \resumeItem{Web app that classifies network traffic as normal or malicious with \textbf{95.68\% accuracy} using a Random Forest model, showing a confidence score and colour-coded security alerts.}
+    \resumeItemListEnd
+
+    \item
+    \textbf{ShikkhaDwar (Learning Management System)} \textit{\small (Team of 3)} \hfill 2025\\
+    \small\textit{Flask, PostgreSQL, Gunicorn, Render} \hfill
+    \href{https://shikkhadwar-81r2.onrender.com/}{Live} $|$
+    \href{https://github.com/nihal-kabir/ShikkhaDwar}{Code}
+    \vspace{-5pt}
+    \resumeItemListStart
+      \resumeItem{Learning platform with \textbf{role-based access} for students, instructors, and admins (courses, auto-graded quizzes, certificates); deployed it on a cloud server and handled its releases.}
+    \resumeItemListEnd
+
+    \item
+    \textbf{BRACU CGPA Calculator \& Should I Retake (Academic Tools)} \hfill 2025\\
+    \small\textit{JavaScript, PDF.js, SheetJS, GitHub Pages} \hfill
+    \href{https://badhon495.github.io/bracu-cgpa-calculator/}{Live} $|$
+    \href{https://github.com/badhon495/should-i-retake}{Code}
+    \vspace{-5pt}
+    \resumeItemListStart
+      \resumeItem{Free websites that calculate CGPA and read uploaded grade sheets (PDF/Excel) to show which courses are worth retaking. Used by \textbf{10,000+ students every month}; grade data never leaves the student's device.}
+    \resumeItemListEnd
+
+  \end{itemize}
+
+
+
+
+%-------------------------------------------
+\end{document}
